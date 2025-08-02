@@ -1,0 +1,10 @@
+.home-page {
+  padding: 20px;
+}
+.content-section {
+  display: flex;
+  gap: 20px;
+}
+.issues-list {
+  flex: 2;
+}

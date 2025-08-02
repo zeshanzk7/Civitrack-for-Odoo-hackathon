@@ -1,0 +1,6 @@
+/* Add styles for Login and Register pages */
+.auth-form {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
